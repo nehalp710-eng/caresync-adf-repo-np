@@ -42,7 +42,7 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "DS_AzureSqlTable",
+						"referenceName": "DS_AzureSqlTable_Postgre",
 						"type": "DatasetReference"
 					}
 				],
