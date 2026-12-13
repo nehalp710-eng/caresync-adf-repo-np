@@ -1,5 +1,5 @@
 {
-	"name": "DS_AzureSqlTable",
+	"name": "DS_AzureSqlTable_Postgre",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "LS_AzureSqlDatabase",
