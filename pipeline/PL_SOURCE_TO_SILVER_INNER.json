@@ -185,11 +185,11 @@
 				"typeProperties": {
 					"notebookPath": "/Users/npatel17777@gmail.com/caresync-adp-repo/Bronze to Silver",
 					"baseParameters": {
-						"landing_timestamp": {
+						"table_name": {
 							"value": "@activity('Read Table Details').output.firstRow.silver_table_name",
 							"type": "Expression"
 						},
-						"table_name": {
+						"landing_timestamp": {
 							"value": "@variables('start_time')",
 							"type": "Expression"
 						}
